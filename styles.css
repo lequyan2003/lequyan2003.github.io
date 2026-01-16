@@ -1,0 +1,141 @@
+/* Custom Styles for Abel Le's Website */
+/* USF Color Scheme: Green #006747, Gold #CFC493 */
+
+/* Typography */
+body {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.2rem;
+    color: #212529;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: "DM Serif Display", serif;
+}
+
+h1 {
+    font-weight: 800;
+}
+
+h2,
+h3,
+h4 {
+    font-weight: 400;
+}
+
+/* Links */
+a {
+    color: #006747 !important;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #00563F !important;
+}
+
+/* Navigation */
+.navbar-brand {
+    color: #000 !important;
+}
+
+.navbar-brand:hover {
+    color: #000 !important;
+}
+
+.navbar-light .nav-link {
+    color: rgba(0, 0, 0, 0.55) !important;
+}
+
+.navbar-light .nav-link:hover {
+    color: rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Buttons */
+.btn-secondary {
+    background-color: #6c757d !important;
+    border-color: #6c757d !important;
+    color: white !important;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268 !important;
+    border-color: #545b62 !important;
+}
+
+/* Contact Info Box */
+.homepage-info {
+    font-size: 90%;
+}
+
+.homepage-info dd {
+    margin-bottom: 0.1rem;
+}
+
+/* Publication Entries */
+.publication-entry {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-bottom: 2rem;
+}
+
+.publication-thumbnail {
+    vertical-align: top;
+    padding-right: 20px;
+    width: 120px;
+}
+
+.publication-thumbnail img {
+    width: 80px;
+    height: auto;
+    display: block;
+}
+
+.publication-title {
+    font-size: 1.3rem;
+    line-height: 1.5;
+    margin-bottom: 0.25rem;
+}
+
+.publication-title a {
+    color: #006747 !important;
+    text-decoration: none !important;
+}
+
+.publication-title a:hover {
+    color: #004d33 !important;
+    text-decoration: underline !important;
+}
+
+.publication-entry td {
+    padding-bottom: 0;
+    line-height: 1.6;
+}
+
+.publication-entry .badge {
+    margin-left: 0.25rem;
+    color: white !important;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    padding: 1rem 0;
+}
+
+.footer .container>div {
+    color: #6c757d;
+    text-align: right;
+}
+
+/* Main content should grow to push footer down */
+.page {
+    flex: 1;
+}
